@@ -2,10 +2,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { 
-  MapPin, 
-  Phone, 
-  Mail, 
+import {
+  MapPin,
+  Phone,
+  Mail,
   Clock,
   Headphones,
   FileText,
@@ -58,7 +58,7 @@ const Contact = () => {
     },
     {
       name: "Technical Support",
-      email: "technical@industriallubricants.com", 
+      email: "technical@industriallubricants.com",
       phone: "+91 99781 12996 ext. 102"
     },
     {
@@ -82,7 +82,7 @@ const Contact = () => {
       email: "headquarters@industriallubricants.com"
     },
     {
-      name: "West Coast Distribution Center", 
+      name: "West Coast Distribution Center",
       address: "456 Pacific Industrial Way",
       city: "Los Angeles, CA 90028",
       phone: "+1 (213) 555-0123",
@@ -91,7 +91,7 @@ const Contact = () => {
     {
       name: "International Office",
       address: "789 Global Trade Center",
-      city: "Houston, TX 77002", 
+      city: "Houston, TX 77002",
       phone: "+1 (713) 555-0456",
       email: "international@industriallubricants.com"
     }
@@ -107,7 +107,7 @@ const Contact = () => {
               Contact Us
             </h1>
             <p className="text-xl lg:text-2xl text-white/90 leading-relaxed">
-              Get expert guidance on industrial lubrication solutions. Our technical 
+              Get expert guidance on industrial lubrication solutions. Our technical
               team is ready to help optimize your equipment performance and operational efficiency.
             </p>
           </div>
@@ -164,7 +164,7 @@ const Contact = () => {
                 Get Technical Consultation
               </h2>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Fill out the form below and our technical experts will contact you 
+                Fill out the form below and our technical experts will contact you
                 within 24 hours to discuss your specific lubrication requirements.
               </p>
 
@@ -247,7 +247,7 @@ const Contact = () => {
                       <label className="block text-sm font-semibold text-foreground mb-2">
                         Message *
                       </label>
-                      <Textarea 
+                      <Textarea
                         placeholder="Please describe your specific requirements, current challenges, or questions about our products..."
                         className="bg-background min-h-32"
                       />
@@ -260,7 +260,7 @@ const Contact = () => {
                       </span>
                     </div>
 
-                    <Button 
+                    <Button
                       type="submit"
                       size="lg"
                       className="w-full bg-primary hover:bg-primary-hover text-primary-foreground font-semibold py-4"
@@ -391,11 +391,11 @@ const Contact = () => {
                       </h3>
                     </div>
                   </div>
-                  
+
                   <div className="space-y-3 text-muted-foreground">
                     <p className="font-medium text-foreground">{office.address}</p>
                     <p>{office.city}</p>
-                    
+
                     <div className="pt-4 border-t border-border space-y-2">
                       <div className="flex items-center space-x-2">
                         <Phone className="h-4 w-4" />
@@ -419,6 +419,40 @@ const Contact = () => {
       </section>
 
       {/* Map Section Placeholder */}
+      {/* <section className="py-20 bg-gradient-subtle">
+        <div className="section-container">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-heading font-bold text-foreground mb-6">
+              Find Us
+            </h2>
+            <p className="text-xl text-muted-foreground">
+              Visit our headquarters and manufacturing facility
+            </p>
+          </div>
+
+          <Card className="industrial-card">
+            <CardContent className="p-0">
+              <div className="h-96 bg-gradient-metallic rounded-lg flex items-center justify-center">
+                <div className="text-center">
+                  <MapPin className="h-16 w-16 text-primary mx-auto mb-4" />
+                  <h3 className="text-2xl font-heading font-semibold text-foreground mb-2">
+                    Interactive Map
+                  </h3>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.936793956066!2d72.49446167600728!3d22.989351617565692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9ac1e08efc69%3A0xfab7c177ee1d4fcb!2sWorld%20Trade%20Tower%2C%20Makarba%2C%20Ahmedabad%2C%20Gujarat%20382210!5e0!3m2!1sen!2sin!4v1761655860271!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  <p className="text-muted-foreground">
+                    A-610 World Trade Tower, Behind Skoda Showroom
+                    Village Makarba
+                  </p>
+                  <Button className="mt-4 bg-primary hover:bg-primary-hover text-primary-foreground">
+                    Get Directions
+                  </Button>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section> */}
+
       <section className="py-20 bg-gradient-subtle">
         <div className="section-container">
           <div className="text-center mb-12">
@@ -429,21 +463,35 @@ const Contact = () => {
               Visit our headquarters and manufacturing facility
             </p>
           </div>
-          
-          <Card className="industrial-card">
+
+          <Card className="industrial-card overflow-hidden">
             <CardContent className="p-0">
-              <div className="h-96 bg-gradient-metallic rounded-lg flex items-center justify-center">
-                <div className="text-center">
-                  <MapPin className="h-16 w-16 text-primary mx-auto mb-4" />
-                  <h3 className="text-2xl font-heading font-semibold text-foreground mb-2">
-                    Interactive Map
-                  </h3>
-                  <p className="text-muted-foreground">
-                    A-610 World Trade Tower, Behind Skoda Showroom
-Village Makarba
+              <div className="bg-gradient-metallic rounded-lg overflow-hidden">
+                
+                {/* Map section */}
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.936793956066!2d72.49446167600728!3d22.989351617565692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9ac1e08efc69%3A0xfab7c177ee1d4fcb!2sWorld%20Trade%20Tower%2C%20Makarba%2C%20Ahmedabad%2C%20Gujarat%20382210!5e0!3m2!1sen!2sin!4v1761655860271!5m2!1sen!2sin"
+                  className="w-full h-[450px] border-0"
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
+
+                <div className="text-center py-6 px-4">
+                  <p className="font-semibold text-white mb-4">
+                    A-610 World Trade Tower, Behind Skoda Showroom, Village Makarba
                   </p>
-                  <Button className="mt-4 bg-primary hover:bg-primary-hover text-primary-foreground">
-                    Get Directions
+                  <Button
+                    asChild
+                    className="bg-primary hover:bg-primary-hover text-primary-foreground"
+                  >
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&destination=World+Trade+Tower,+Makarba,+Ahmedabad,+Gujarat+382210"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Get Directions
+                    </a>
                   </Button>
                 </div>
               </div>
@@ -451,6 +499,8 @@ Village Makarba
           </Card>
         </div>
       </section>
+
+
     </div>
   );
 };
